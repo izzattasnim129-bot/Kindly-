@@ -1,0 +1,37 @@
+name: RDP
+
+#rdp by JoyWardanaa modifed
+
+on:
+
+workflow_dispatch:
+
+jobs:
+
+secure-rdp:
+
+runs-on: windows-latest
+
+timeout-minutes: 3600
+
+steps:
+
+name: Configure Core RDP
+
+Settings By JoyWardanaa
+
+run: |
+
+Set-ItemProperty -Path 'HKLM: \System\CurrentControlSet\Co ntrol\Terminsalinr' -Name "fDenyTSConnections" - Value 0-Force
+
++
+
+1,205
+
+Search for this tutorial > Set-ItemProperty -Path 'HKLM: \System\CurrentControlSet\Control\T87 erminal Server\WinStations\RDP-Tcp' -Name "UserAuthentication" -Value 0
+
+-Force
+
+699
+
+Set-ItemProperty -Path 'HKLM: \System\CurrentControlSet\Control\ erminal Server\WinStations\RDP-TCP112 -Name "SecurityLayer" -Value 0 -Force
